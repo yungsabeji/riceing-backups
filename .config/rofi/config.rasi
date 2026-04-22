@@ -1,0 +1,81 @@
+* {
+    bg0:    #0F1116;
+    bg1:    #191C22;
+    bg2:    #2A2F38;
+    bg3:    #433843;
+    fg0:    #C3B6B2;
+    fg1:    #7A646E;
+    accent: #B85C5C;
+
+    background-color: @bg0;
+    text-color: @fg0;
+    border-color: @accent;
+    selected-normal-background: @accent;
+    selected-normal-foreground: @fg0;
+    normal-background: @bg1;
+    normal-foreground: @fg0;
+    alternate-normal-background: @bg2;
+    alternate-normal-foreground: @fg0;
+    active-background: @bg3;
+    active-foreground: @fg0;
+    urgent-background: @accent;
+    urgent-foreground: @bg0;
+}
+
+window {
+    width: 30%;
+    border: 2;
+    border-color: @border-color;
+    border-radius: 10;
+    background-color: @background-color;
+    padding: 12;
+}
+
+mainbox {
+    background-color: @background-color;
+    spacing: 8;
+}
+
+inputbar {
+    background-color: @bg1;
+    text-color: @fg0;
+    border: 0;
+    padding: 10;
+    border-radius: 8;
+}
+
+prompt {
+    text-color: @accent;
+    margin: 0 8 0 0;
+}
+
+entry {
+    text-color: @fg0;
+}
+
+listview {
+    background-color: @background-color;
+    lines: 8;
+    columns: 1;
+    fixed-height: false;
+    spacing: 6;
+    scrollbar: false;
+    padding: 6 0 0;
+}
+
+element {
+    background-color: @bg1;
+    text-color: @fg0;
+    padding: 10;
+    border-radius: 8;
+}
+
+element selected {
+    background-color: @accent;
+    text-color: @fg0;
+}
+
+element-text {
+    background-color: inherit;
+    text-color: inherit;
+}
